@@ -1,1 +1,0 @@
-# [Safari Extension](https://github.com/andre0707/gcAE/wiki/Safari-Extension)
