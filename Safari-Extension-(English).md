@@ -4,7 +4,7 @@ With version 4.0 gcAE now includes a Safari Web Extension. This will add all the
 
 [Safari Web Extension](https://developer.apple.com/documentation/safariservices/safari_web_extensions) is just an extension for your Safari browser.
 
-If gcAE gets permission, all you configured actions will be added on the top right of every geocache website.
+If gcAE gets permission, all your configured actions will be added on the top right of every geocache website.
 
 <img src="https://github.com/andre0707/gcAE/blob/main/Wiki/img/listing.png" width="400" alt="Listing">
 
