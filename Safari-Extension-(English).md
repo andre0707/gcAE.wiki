@@ -13,9 +13,9 @@ You can check with this icon if a Safari extension is interacting with the curre
 <img src="https://github.com/andre0707/gcAE/blob/main/Wiki/img/listing2.png" width="400" alt="Extensions in address bar">
 
 
-# Activation
+# Activation/Enabling Safari extension
 
-There are two options how to enable a Safari web extension.
+There are two options how to activate/enable a Safari web extension.
 
 
 ## 1. General Settings App
