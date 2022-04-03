@@ -8,7 +8,7 @@ If gcAE gets permission, all your configured actions will be added on the top ri
 
 <img src="https://github.com/andre0707/gcAE/blob/main/Wiki/img/listing.png" width="400" alt="Listing">
 
-You can check with this icon if a Safari extension is interacting with the current side:
+You can check with this icon if a Safari extension is interacting with the current website:
 
 <img src="https://github.com/andre0707/gcAE/blob/main/Wiki/img/listing2.png" width="400" alt="Extensions in address bar">
 
