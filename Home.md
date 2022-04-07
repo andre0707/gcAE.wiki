@@ -3,7 +3,7 @@
 * [Safari Extension](https://github.com/andre0707/gcAE/wiki/Safari-Extension-(English))
 * [Calendar Entries](https://github.com/andre0707/gcAE/wiki/%5BENG%5D-Calendar-Entries)
 * [Open Geocaching app from email](https://github.com/andre0707/gcAE/wiki/%5BENG%5D-Open-Geocaching-app-from-email)
-* [Reverse Cache Numbers](https://github.com/andre0707/gcAE/wiki/Reverse-Cache-Numbers)
+* [Reverse Cache Numbers](https://github.com/andre0707/gcAE/wiki/%5BENG%5D-Reverse-Cache-Numbers)
 
 
 ## German
