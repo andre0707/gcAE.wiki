@@ -8,6 +8,6 @@
 
 ## German
 * [Safari Extension](https://github.com/andre0707/gcAE/wiki/Safari-Extension-(German))
-* [Kalendereinträge](https://github.com/andre0707/gcAE/wiki/Kalendereinträge-(German))
+* [Kalendereinträge](https://github.com/andre0707/gcAE/wiki/%5BGER%5D-Kalendereinträge)
 * [Geocaching App aus Email öffnen](https://github.com/andre0707/gcAE/wiki/%5BGER%5D-Geocaching-App-aus-Email-öffnen)
 * [Reverse Cache Zahlen](https://github.com/andre0707/gcAE/wiki/Reverse-Cache-Zahlen)
