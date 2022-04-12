@@ -40,4 +40,4 @@ Entfernt den Bereich mit den weiteren Links links von der Karte.
 
 <img src="https://github.com/andre0707/gcAE/blob/main/Wiki/img/listing_3.png" width="400" alt="Listing mit allen Hintergrundaktionen">
 
-Bereinigtes Listing
+Bereinigtes Listing mit hinzugefügten Aktionen.
