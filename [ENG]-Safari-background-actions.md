@@ -1,0 +1,43 @@
+# Safari background actions
+
+The selected background actions are automatically executed when loading a geocaching website.
+These actions are mainly to remove not needed elements from the website.
+
+This image shows a regular geocache listing:
+
+<img src="https://github.com/andre0707/gcAE/blob/main/Wiki/img/listing_1.png" width="400" alt="Listing ohne gcAE">
+
+Each background action will effect a different area. The areas are marked on the following image:
+
+<img src="https://github.com/andre0707/gcAE/blob/main/Wiki/img/listing_2.png" width="400" alt="Hintergrundaktionen">
+
+## Background actions
+
+### Remove disclaimer note
+This will remove the yellow disclaimer note section.
+
+### Auto decrypt hints
+The rot13 encryption will be removed, so the hints are directly readable. The decryption key table will also be removed.
+
+### Remove ads section
+Removes the sections with ads on the right side.
+
+### Remove print section
+Removes the are to print the listing on the top right below the coordinates.
+
+### Clean attributes section
+Removes the *What are Attributes?* link in the attributes section.
+
+### Clean inventory section
+Removes the *What are Trackable Items?* link in the inventory section.
+
+### Remove map section
+Removes the map.
+
+### Clean other links section
+Removes the section with additional links like *Find...* and *For online maps...*.
+
+
+<img src="https://github.com/andre0707/gcAE/blob/main/Wiki/img/listing_3.png" width="400" alt="Listing mit allen Hintergrundaktionen">
+
+Cleaned listing
