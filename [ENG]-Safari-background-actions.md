@@ -40,4 +40,4 @@ Removes the section with additional links like *Find...* and *For online maps...
 
 <img src="https://github.com/andre0707/gcAE/blob/main/Wiki/img/listing_3.png" width="400" alt="Listing mit allen Hintergrundaktionen">
 
-Cleaned listing
+Cleaned listing with added actions.
