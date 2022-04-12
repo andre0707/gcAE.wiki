@@ -13,8 +13,10 @@ Jede Hintergrundaktion betrifft einen anderen Bereich. Diese sind im folgenden B
 
 ## Hintergrundaktionen
 
-### Hinweise entschlüsselt anzeigen
+### Entferne Hinweis-Banner zur Nutzung der Seite
+Entfernt den gelben Hinweis-Banner.
 
+### Hinweise entschlüsselt anzeigen
 Die rot13 Verschlüsslung der Hinweise wird entfernt, so dass die Hinweise direkt lesbar sind. Außerdem wird der Bereich der Entschlüsslungstabelle entfernt.
 
 ### Entferne Bereich mit der Werbung
