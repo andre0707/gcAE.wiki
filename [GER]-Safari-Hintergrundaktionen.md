@@ -37,7 +37,12 @@ Entfernt die Karte.
 ### Bereinige Bereich mit anderen Links
 Entfernt den Bereich mit den weiteren Links links von der Karte.
 
+### Favoritenprozent automatisch laden
+Die Favoriten-Prozentanzeige wird automatisch geladen und hinter den Favoriten-Wert angezeigt.
+
 
 <img src="https://github.com/andre0707/gcAE/blob/main/Wiki/img/listing_3.png" width="400" alt="Listing mit allen Hintergrundaktionen">
 
 Bereinigtes Listing mit hinzugefügten Aktionen.
+
+(Karte wurde dabei nicht entfernt und die Favoriten-Prozentanzeige nicht hinzugefügt)
