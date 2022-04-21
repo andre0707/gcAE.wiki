@@ -5,11 +5,11 @@ These actions are mainly to remove not needed elements from the website.
 
 This image shows a regular geocache listing:
 
-<img src="https://github.com/andre0707/gcAE/blob/main/Wiki/img/listing_1.png" width="400" alt="Listing ohne gcAE">
+<img src="https://github.com/andre0707/gcAE/blob/main/Wiki/img/listing_1.png" width="400" alt="Listing without gcAE">
 
 Each background action will effect a different area. The areas are marked on the following image:
 
-<img src="https://github.com/andre0707/gcAE/blob/main/Wiki/img/listing_2.png" width="400" alt="Hintergrundaktionen">
+<img src="https://github.com/andre0707/gcAE/blob/main/Wiki/img/listing_2.png" width="400" alt="Background actions">
 
 ## Background actions
 
@@ -37,7 +37,12 @@ Removes the map.
 ### Clean other links section
 Removes the section with additional links like *Find...* and *For online maps...*.
 
+### Automatically load favorite percentage score
+This will load the favorite percentage score if a geocache has any favorite points and add it behind the total favorits amount.
 
-<img src="https://github.com/andre0707/gcAE/blob/main/Wiki/img/listing_3.png" width="400" alt="Listing mit allen Hintergrundaktionen">
+
+<img src="https://github.com/andre0707/gcAE/blob/main/Wiki/img/listing_3.png" width="400" alt="Listing with most background actions">
 
 Cleaned listing with added actions.
+
+(Map was not removed and favorite percentage not added)
