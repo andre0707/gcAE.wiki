@@ -1,3 +1,15 @@
+# Current behaviour
+
+The calendar action will use a direct link to the main gcAE app. 
+Links to apps require the user to confirm to open the app.
+
+
+***
+
+
+
+
+# OUTDATED
 The calendar action requires to send a local notification which needs to be clicked.
 
 Clicking the button on the Safari extension to add to calendar will first send a silent notification.
