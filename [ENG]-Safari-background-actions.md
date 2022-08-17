@@ -40,6 +40,9 @@ Removes the section with additional links like *Find...* and *For online maps...
 ### Automatically load favorite percentage score
 This will load the favorite percentage score if a geocache has any favorite points and add it behind the total favorits amount.
 
+### Enlarge the field personal cache notes
+This will vertical enlarge the field for personal cache notes. This also enlarges the field size while editing the personal cache note.
+
 
 <img src="https://github.com/andre0707/gcAE/blob/main/Wiki/img/listing_3.png" width="400" alt="Listing with most background actions">
 
