@@ -1,3 +1,16 @@
+# AKTUELL
+
+Die Aktion um Kalendereinträge zu erstellen verwendet jetzt einen Link direkt in die gcAE App.
+Links die Apps öffnen, erfordern immer eine Bestätigung durch den Nutzer.
+
+
+***
+
+
+
+
+# VERALTET
+
 Die Aktion um Kalendereinträge zu erstellen, basiert auf lokalen Benachrichtigungen, die angeklickt werden müssen.
 
 Wird die Aktion **Kalendereintrag hinzufügen** angeklickt, wird die Benachrichtigung still zugestellt.
