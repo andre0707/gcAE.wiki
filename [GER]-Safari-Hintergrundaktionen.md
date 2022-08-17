@@ -40,6 +40,9 @@ Entfernt den Bereich mit den weiteren Links links von der Karte.
 ### Favoritenprozent automatisch laden
 Die Favoriten-Prozentanzeige wird automatisch geladen und hinter dem Favoriten-Wert angezeigt.
 
+### Feld Persönliche Notizen vergrößern
+Das Feld mit den Persönlichen Notizen wird in der Höhe vergrößert. Dies betrifft sowohl den Eingabemodus, als auch die Anzeige.
+
 
 <img src="https://github.com/andre0707/gcAE/blob/main/Wiki/img/listing_3.png" width="400" alt="Listing mit allen Hintergrundaktionen">
 
