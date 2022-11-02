@@ -5,6 +5,7 @@
 * [Calendar Entries](https://github.com/andre0707/gcAE/wiki/%5BENG%5D-Calendar-Entries)
 * [Open Geocaching app from email](https://github.com/andre0707/gcAE/wiki/%5BENG%5D-Open-Geocaching-app-from-email)
 * [Reverse Cache Numbers](https://github.com/andre0707/gcAE/wiki/%5BENG%5D-Reverse-Cache-Numbers)
+* [day1976 reverse cache](https://github.com/andre0707/gcAE/wiki/Day1976-Reverse-Cache)
 
 
 ## German
